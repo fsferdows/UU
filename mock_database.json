@@ -1,0 +1,81 @@
+{
+  "students": [
+    {
+      "student_id": "STUD2026001",
+      "full_name": "Jane Doe",
+      "is_new_student": false,
+      "identification_method": "FACE_RECOGNITION",
+      "requires_face_capture": false,
+      "registered_at": "2026-05-15T08:30:00Z",
+      "face_data_url": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='40' fill='%234F46E5'/></svg>",
+      "photo_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop"
+    },
+    {
+      "student_id": "STUD2026042",
+      "full_name": "David Chen",
+      "is_new_student": false,
+      "identification_method": "ID_CARD_SCAN",
+      "requires_face_capture": false,
+      "registered_at": "2026-05-20T10:15:00Z",
+      "face_data_url": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='40' fill='%2310B981'/></svg>",
+      "photo_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop"
+    },
+    {
+      "student_id": "STUD2026108",
+      "full_name": "Elena Rostova",
+      "is_new_student": false,
+      "identification_method": "FACE_RECOGNITION",
+      "requires_face_capture": false,
+      "registered_at": "2026-06-01T09:00:00Z",
+      "face_data_url": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><circle cx='50' cy='50' r='40' fill='%23F59E0B'/></svg>",
+      "photo_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop"
+    }
+  ],
+  "attendance_logs": [
+    {
+      "id": "log_001",
+      "student_id": "STUD2026001",
+      "full_name": "Jane Doe",
+      "action": "ENTRY",
+      "timestamp": "2026-06-04T08:15:22Z",
+      "image_reference_captured": "jane_doe_entry_0815.jpg",
+      "method": "FACE_RECOGNITION",
+      "confidence_score": 0.96
+    },
+    {
+      "id": "log_002",
+      "student_id": "STUD2026108",
+      "full_name": "Elena Rostova",
+      "action": "ENTRY",
+      "timestamp": "2026-06-04T08:45:10Z",
+      "image_reference_captured": "elena_rostova_entry_0845.jpg",
+      "method": "FACE_RECOGNITION",
+      "confidence_score": 0.94
+    },
+    {
+      "id": "log_003",
+      "student_id": "STUD2026042",
+      "full_name": "David Chen",
+      "action": "ENTRY",
+      "timestamp": "2026-06-04T09:02:44Z",
+      "image_reference_captured": "david_chen_entry_0902.jpg",
+      "method": "ID_CARD_SCAN",
+      "confidence_score": 0.99
+    },
+    {
+      "id": "log_004",
+      "student_id": "STUD2026001",
+      "full_name": "Jane Doe",
+      "action": "EXIT",
+      "timestamp": "2026-06-04T12:30:15Z",
+      "image_reference_captured": "jane_doe_exit_1230.jpg",
+      "method": "FACE_RECOGNITION",
+      "confidence_score": 0.95
+    }
+  ],
+  "stats": {
+    "current_occupancy": 2,
+    "total_entries_today": 3,
+    "total_exits_today": 1
+  }
+}

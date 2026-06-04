@@ -1,0 +1,6 @@
+{
+  "name": "University Attendance & Auto-Registration System",
+  "description": "Smart full-stack entry-terminal and dashboard console utilizing Gemini's vision capability for automatic student ID OCR registrations, Face-ID attendance logging, real-time occupancy counting, and trend visualizations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
